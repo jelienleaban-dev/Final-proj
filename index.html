@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strawberry Matcha</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>HELLO</h1>
+        <p>I'm Jelien Latoza Leaban</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p> I'm a passionate stHelloudent who lives for excitement, challenge, and growth.
+         I'm a thrill-seeker at heart always looking for new experiences that push my limits and teach me something new. 
+         Whether it's through sports, adventure, or trying out different activities, I love staying active and exploring what I’m capable of. 
+         I enjoy diving into different interests, learning new skills, and embracing opportunities that keep life fun and dynamic. 
+         With a mix of energy, curiosity, and dedication, I'm always ready for the next challenge that comes my way.</p>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
+        <div class="projects" id="projectContainer">
+    
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p>Email: <strong>jelienleaban@gmail.com</strong></p>
+        <p> Number: <strong>09467336826</strong></p>
+        <button onclick="sendMessage()">Send a Message</button>
+    </section>
+
+    <footer>
+        <p>© 2025 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+    <script>
+    
+        const projects = [
+            { title: "Grade Computation Project", desc: "https://gradecomputationleaban11.netlify.app" },
+            { title: "Simple Calculator Project", desc: "https://simplecalleaban.netlify.app" },
+        ];
+
+         const container = document.getElementById("projectContainer");
+
+        projects.forEach(p => {
+            const card = document.createElement("div");
+            card.className = "project-card";
+            card.innerHTML = `<h3>${p.title}</h3><p>${p.desc}</p>`;
+            container.appendChild(card);
+        });
+
+
+        function sendMessage() {
+            alert("Thank you for contacting me!");
+        }
+    </script>
+
+</body>
+</html>
